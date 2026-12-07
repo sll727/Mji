@@ -18,7 +18,7 @@ jobs:
           java-version: '17'  # M叽 需要 JDK 11+，这里用 17 更稳定
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v3  # 自动识别项目里的 Gradle Wrapper
+        uses: gradle/actions/setup-gradle@v4  # 自动识别项目里的 Gradle Wrapper
 
       - name: Build Debug APK
         run: ./gradlew :app:assembleDebug --stacktrace  # 核心构建命令
