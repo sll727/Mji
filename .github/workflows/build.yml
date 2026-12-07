@@ -20,6 +20,9 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4  # 自动识别项目里的 Gradle Wrapper
 
+      - name: Grant execute permission for gradlew
+        run: chmod +x ./gradlew
+        
       - name: Build Debug APK
         run: ./gradlew :app:assembleDebug --stacktrace  # 核心构建命令
 
